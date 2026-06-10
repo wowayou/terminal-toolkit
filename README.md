@@ -1,33 +1,30 @@
-# Terminal Toolkit
+# Terminal Git Toolkit
 
-开发环境增强工具集，适用于Windows Terminal + WSL2环境。
+极简 Git 别名配置，零依赖，零内存占用。
 
-## 核心功能
-
-为纯终端环境提供Git状态可视化方案，解决无GUI时的痛点。
-
-### 三层增强架构
-
-1. **Starship Prompt** - 实时显示git分支和文件状态
-2. **lazygit TUI** - 终端版Git GUI（37k+ stars）
-3. **Git别名** - 命令简化80%
-
-## 快速开始
+## 快速安装
 
 ```bash
-./scripts/setup-dev-env.sh
-source ~/.bashrc
+./install.sh
 ```
 
-## 兼容性
+## 别名列表
 
-✅ Claude Code  
-✅ WSL2 + Windows Terminal  
-✅ Git 2.43+  
+```bash
+git s    # status -sb (简洁状态)
+git l    # log --oneline --graph -10 (图形日志)
+git d    # diff (工作区修改)
+git ds   # diff --staged (已暂存修改)
+git co   # checkout (切换分支)
+git br   # branch (分支列表)
+```
 
-## 文档
+## 特点
 
-完整文档：[WINDOWS_TERMINAL_SETUP.md](./WINDOWS_TERMINAL_SETUP.md)
+- ✅ 零依赖（纯 Git 原生）
+- ✅ 零内存占用（无额外进程）
+- ✅ 一键安装（12 行脚本）
+- ✅ 适用于所有平台
 
 ## License
 
